@@ -27,7 +27,7 @@ This project performs **Sentiment Analysis** on product reviews using **Natural 
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/Product-Reviews-Sentiment-Analysis.git
+git clone https://github.com/Eri-coder03/Product-Reviews-Sentiment-Analysis.git
 cd Product-Reviews-Sentiment-Analysis
 pip install -r requirements.txt
 ```
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 ## Run the Project
 
 ```bash
-python sentiment_analysis.py
+python app.py
 ```
 
 ## Results
